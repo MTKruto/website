@@ -1240,6 +1240,20 @@ Hide the member list of a group to non-admins.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/gh/methods/inviteuserstobot">inviteUsersToBot</a>
+<div><div>
+
+Invite multiple users to a bot.
+
+</div></div>
+<div class="descr-list-border"></div>
+<a href="/gh/methods/inviteusertobot">inviteUserToBot</a>
+<div><div>
+
+Invite a single user to a bot.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/gh/methods/joinchat">joinChat</a>
 <div><div>
 
