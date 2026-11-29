@@ -104,6 +104,13 @@ Any type specifying where bot commands are available.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/gh/types/botsettings">BotSettings</a>
+<div><div>
+
+<i style="opacity: 0.5">No Description</i>
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/gh/types/bottokencheckresult">BotTokenCheckResult</a>
 <div><div>
 

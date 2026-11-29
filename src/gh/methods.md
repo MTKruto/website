@@ -759,6 +759,13 @@ Set the bot's name in the given language.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/gh/methods/setmysettings">setMySettings</a>
+<div><div>
+
+Set the bot's settings.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/gh/methods/setmyshortdescription">setMyShortDescription</a>
 <div><div>
 
