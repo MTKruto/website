@@ -759,6 +759,13 @@ Set the bot's name in the given language.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/methods/setmysettings">setMySettings</a>
+<div><div>
+
+Set the bot's settings.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/methods/setmyshortdescription">setMyShortDescription</a>
 <div><div>
 
