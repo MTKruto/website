@@ -189,6 +189,13 @@ Get the country code for the current user based on its IP address.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/gh/methods/getdefaultmessagettl">getDefaultMessageTtl</a>
+<div><div>
+
+Get the default message TTL.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/gh/methods/getgiftprivacy">getGiftPrivacy</a>
 <div><div>
 
