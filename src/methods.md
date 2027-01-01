@@ -189,6 +189,13 @@ Get the country code for the current user based on its IP address.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/methods/getdefaultmessagettl">getDefaultMessageTtl</a>
+<div><div>
+
+Get the default message TTL.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/methods/getgiftprivacy">getGiftPrivacy</a>
 <div><div>
 
@@ -1293,6 +1300,13 @@ Leave a chat.
 <div><div>
 
 Mark all mentions in a chat as read.
+
+</div></div>
+<div class="descr-list-border"></div>
+<a href="/methods/markallreactionsasread">markAllReactionsAsRead</a>
+<div><div>
+
+Mark all reactions in a chat as read.
 
 </div></div>
 <div class="descr-list-border"></div>
@@ -3111,6 +3125,13 @@ Retrieve a single story.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/methods/hidestories">hideStories</a>
+<div><div>
+
+Hide stories from a chat.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/methods/removestoriesfromhighlights">removeStoriesFromHighlights</a>
 <div><div>
 
@@ -3136,6 +3157,13 @@ Report multiple stories.
 <div><div>
 
 Report a single story.
+
+</div></div>
+<div class="descr-list-border"></div>
+<a href="/methods/showstories">showStories</a>
+<div><div>
+
+Show stories from a chat.
 
 </div></div>
 <div class="descr-list-border"></div>
