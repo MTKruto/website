@@ -3125,6 +3125,13 @@ Retrieve a single story.
 
 </div></div>
 <div class="descr-list-border"></div>
+<a href="/gh/methods/hidestories">hideStories</a>
+<div><div>
+
+Hide stories from a chat.
+
+</div></div>
+<div class="descr-list-border"></div>
 <a href="/gh/methods/removestoriesfromhighlights">removeStoriesFromHighlights</a>
 <div><div>
 
@@ -3150,6 +3157,13 @@ Report multiple stories.
 <div><div>
 
 Report a single story.
+
+</div></div>
+<div class="descr-list-border"></div>
+<a href="/gh/methods/showstories">showStories</a>
+<div><div>
+
+Show stories from a chat.
 
 </div></div>
 <div class="descr-list-border"></div>
